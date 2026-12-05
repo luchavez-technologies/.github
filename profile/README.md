@@ -97,6 +97,7 @@ LaraKube Cloud makes things easier, but nothing depends on it. Leave any time an
 |:--|:--|
 | [**larakube-cli**](https://github.com/luchavez-technologies/larakube-cli) | The LaraKube CLI: scaffold, run and deploy Laravel on Kubernetes. |
 | [**larakube-desktop**](https://github.com/luchavez-technologies/larakube-desktop) | LaraKube Desktop, the app store and projects on your computer. ([Downloads](https://github.com/luchavez-technologies/larakube-desktop-releases/releases)) |
+| [**larakube-runner**](https://github.com/luchavez-technologies/larakube-runner) | The job image LaraKube Cloud runs for each server operation: one allow-listed LaraKube CLI command, credentials kept out of logs, a signed result. Read exactly what touches your server. |
 | [**homebrew-larakube**](https://github.com/luchavez-technologies/homebrew-larakube) | The Homebrew tap for the LaraKube CLI. |
 | [**larakube-linux**](https://github.com/luchavez-technologies/larakube-linux) | The Linux image LaraKube Desktop runs on Windows (WSL2). |
 | [**larakube-docs**](https://github.com/luchavez-technologies/larakube-docs) | The documentation at [docs.larakube.app](https://docs.larakube.app). |
